@@ -1,0 +1,5 @@
+package com.library.backend.exception;
+
+public class GlobalExceptionHandler {
+    
+}
